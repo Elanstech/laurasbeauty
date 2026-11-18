@@ -108,7 +108,11 @@ document.addEventListener('DOMContentLoaded', function() {
  * Initialize the page with category data
  */
 function initializePage(category) {
-    const config = categoryConfig[category];
+    let config = categoryConfig[category];
+    // Black Friday event: the specials page shows the offer while it runs
+    if (category === 'specials' && window.LBT_BF && window.LBT_BF.active) {
+        config = Object.assign({}, config, window.LBT_BF.specialsHero);
+    }
     updateHeroSection(config);
     loadServices(config.jsonFile);
 }
@@ -187,6 +191,11 @@ function renderServices(services) {
  */
 function buildPriceHTML(service) {
     let html = '';
+    // Black Friday event: eligible services show the 25% off price (see /js/black-friday.js)
+    const bf = window.LBT_BF;
+    if (bf && bf.eligible(service, document.body.getAttribute('data-category'))) {
+        return `<span class="bf-price-was">${service.price}</span> <span class="bf-price-now">${bf.salePrice(service.price)}</span> <span class="bf-price-tag">${bf.percent}% off for Black Friday</span>`;
+    }
     if (service.regularPrice && service.price) {
         html += `<span class="price-original">${service.regularPrice}</span> <span class="price-sale">${service.price}</span>`;
     } else if (service.price) {
