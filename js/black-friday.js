@@ -1,7 +1,8 @@
 /* ============================================
    BLACK FRIDAY EVENT 2026 — Laura's Beauty Touch
    25% off, Nov 18 through Mon Nov 30 (New York time).
-   Excludes eyelash extensions, massages and nail services.
+   Excludes eyelash extensions, massages, nail services,
+   body treatments and add-ons.
 
    Everything for the promotion lives in this file and
    /css/black-friday.css. It switches itself on and off by
@@ -15,7 +16,7 @@
     var END = Date.UTC(2026, 11, 1, 5, 0, 0);    // end of Mon Nov 30 ET
     var PERCENT = 25;
     var BOOK_URL = 'https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/all-offer?share=true&pId=2609547';
-    var EXCLUSIONS = 'eyelash extensions, massages and nail services';
+    var EXCLUSIONS = 'eyelash extensions, massages, nail services, body treatments and add-ons';
 
     var now = Date.now();
     var active = now >= START && now < END;
@@ -23,7 +24,7 @@
     if (preview) active = preview[1] === 'on';
 
     // Categories where nothing is marked down
-    var EXCLUDED_CATEGORIES = { nails: true, packages: true, specials: true };
+    var EXCLUDED_CATEGORIES = { nails: true, packages: true, specials: true, body: true, addons: true };
     // Individual services that are not part of the offer
     var EXCLUDED_NAMES = /massage|extension|manicure|pedicure|\b[234]D\b|eyelash removal/i;
 
@@ -58,7 +59,7 @@
             badge: 'Black Friday',
             title: PERCENT + '% off',
             subtitle: 'November 18 through Monday, November 30',
-            description: 'Facials, laser hair removal, waxing, brows, lash lifts, permanent makeup and body treatments. Offer excludes ' + EXCLUSIONS + '.'
+            description: 'Facials, laser hair removal, waxing, brows, lash lifts and permanent makeup. Offer excludes ' + EXCLUSIONS + '.'
         }
     };
 
@@ -78,8 +79,7 @@
         { name: 'Full Body Laser for Her', price: 500, href: 'servicecategories/laser.html' },
         { name: 'Waxing', from: true, price: 8, href: 'servicecategories/wax.html' },
         { name: 'Lash Lift or Brow Lamination', price: 99, href: 'servicecategories/brows-lashes-pmu.html' },
-        { name: 'Microblading Eyebrows', price: 500, href: 'servicecategories/brows-lashes-pmu.html' },
-        { name: 'Body Treatments', from: true, price: 75, href: 'servicecategories/body.html' }
+        { name: 'Microblading Eyebrows', price: 500, href: 'servicecategories/brows-lashes-pmu.html' }
     ];
 
     function el(tag, className, html) {
@@ -147,7 +147,7 @@
         hero.innerHTML =
             '<p class="bf-hero-name">Black Friday at Laura&rsquo;s Beauty Touch</p>' +
             '<p class="bf-hero-title">' + PERCENT + '% off</p>' +
-            '<p class="bf-hero-sub">Facials, laser hair removal, waxing, brows, lash lifts and body treatments, November 18 to 30.</p>' +
+            '<p class="bf-hero-sub">Facials, laser hair removal, waxing, brows and lash lifts, November 18 to 30.</p>' +
             '<div class="bf-actions">' +
                 '<a href="' + BOOK_URL + '" target="_blank" rel="noopener" class="bf-btn bf-btn-gold">Book an appointment</a>' +
                 '<a href="' + base + 'servicecategories/specials.html" class="bf-btn bf-btn-line">See what&rsquo;s included</a>' +
@@ -176,7 +176,7 @@
             '<div class="bf-menu-inner">' +
                 '<div class="bf-menu-head">' +
                     '<h2 class="bf-menu-title">The Black Friday menu</h2>' +
-                    '<p class="bf-menu-lede">Every facial, laser, waxing, brow, lash lift, permanent makeup and body treatment is ' + PERCENT + '% off from November 18 through Monday, November 30. A few to start with:</p>' +
+                    '<p class="bf-menu-lede">Every facial, laser, waxing, brow, lash lift and permanent makeup service is ' + PERCENT + '% off from November 18 through Monday, November 30. A few to start with:</p>' +
                 '</div>' +
                 '<ul class="bf-menu-list">' + rows + '</ul>' +
                 '<div class="bf-menu-foot">' +
