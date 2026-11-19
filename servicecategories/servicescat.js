@@ -13,6 +13,20 @@ const categoryConfig = {
         description: 'Discover our range of specialized facial treatments designed to address your unique skincare needs and reveal your natural radiance.',
         badge: 'Luxury Skincare'
     },
+    addons: {
+        jsonFile: '../data/addons.json',
+        title: 'Add-On Services',
+        subtitle: 'Enhance your treatment with our premium add-ons',
+        description: 'Elevate your spa experience with our carefully curated selection of treatment enhancements.',
+        badge: 'Enhancement Services'
+    },
+    body: {
+        jsonFile: '../data/body.json',
+        title: 'Body Treatments',
+        subtitle: 'Indulge in full-body relaxation and rejuvenation',
+        description: 'Experience ultimate relaxation with our luxurious body treatments designed to revitalize your entire being.',
+        badge: 'Full Body Wellness'
+    },
     specials: {
         jsonFile: '../data/specials.json',
         title: 'Spa Specials',
