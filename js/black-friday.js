@@ -58,7 +58,7 @@
             badge: 'Black Friday',
             title: PERCENT + '% off',
             subtitle: 'November 18 through Monday, November 30',
-            description: 'Facials, laser hair removal, waxing, brows, lash lifts, permanent makeup and body treatments. Offer excludes ' + EXCLUSIONS + '.'
+            description: 'Facials, laser hair removal, waxing, brows, lash lifts and permanent makeup. Offer excludes ' + EXCLUSIONS + '.'
         }
     };
 
@@ -78,8 +78,7 @@
         { name: 'Full Body Laser for Her', price: 500, href: 'servicecategories/laser.html' },
         { name: 'Waxing', from: true, price: 8, href: 'servicecategories/wax.html' },
         { name: 'Lash Lift or Brow Lamination', price: 99, href: 'servicecategories/brows-lashes-pmu.html' },
-        { name: 'Microblading Eyebrows', price: 500, href: 'servicecategories/brows-lashes-pmu.html' },
-        { name: 'Body Treatments', from: true, price: 75, href: 'servicecategories/body.html' }
+        { name: 'Microblading Eyebrows', price: 500, href: 'servicecategories/brows-lashes-pmu.html' }
     ];
 
     function el(tag, className, html) {
@@ -147,7 +146,7 @@
         hero.innerHTML =
             '<p class="bf-hero-name">Black Friday at Laura&rsquo;s Beauty Touch</p>' +
             '<p class="bf-hero-title">' + PERCENT + '% off</p>' +
-            '<p class="bf-hero-sub">Facials, laser hair removal, waxing, brows, lash lifts and body treatments, November 18 to 30.</p>' +
+            '<p class="bf-hero-sub">Facials, laser hair removal, waxing, brows and lash lifts, November 18 to 30.</p>' +
             '<div class="bf-actions">' +
                 '<a href="' + BOOK_URL + '" target="_blank" rel="noopener" class="bf-btn bf-btn-gold">Book an appointment</a>' +
                 '<a href="' + base + 'servicecategories/specials.html" class="bf-btn bf-btn-line">See what&rsquo;s included</a>' +
@@ -176,7 +175,7 @@
             '<div class="bf-menu-inner">' +
                 '<div class="bf-menu-head">' +
                     '<h2 class="bf-menu-title">The Black Friday menu</h2>' +
-                    '<p class="bf-menu-lede">Every facial, laser, waxing, brow, lash lift, permanent makeup and body treatment is ' + PERCENT + '% off from November 18 through Monday, November 30. A few to start with:</p>' +
+                    '<p class="bf-menu-lede">Every facial, laser, waxing, brow, lash lift and permanent makeup service is ' + PERCENT + '% off from November 18 through Monday, November 30. A few to start with:</p>' +
                 '</div>' +
                 '<ul class="bf-menu-list">' + rows + '</ul>' +
                 '<div class="bf-menu-foot">' +
