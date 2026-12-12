@@ -7697,3 +7697,7 @@ a.contact-value:hover {
     height: 0;
     z-index: 996;
 }
+
+/* Pictures carry their real width and height in the HTML so the page does not jump while they load.
+   This keeps those numbers from ever stretching a picture: any rule that sets a height still wins. */
+:where(img[width][height]) { height: auto; }
