@@ -1,7 +1,7 @@
 /* ==========================================================
    HOLIDAY 2026 THEME  (Christmas & New Year specials)
    Adds falling snow, warm lights and snow drifts to the
-   homepage hero, the homepage holiday band and the specials page.
+   homepage hero and the specials page.
    Remove together with css/holiday.css when the specials end.
    ========================================================== */
 (function () {
@@ -69,14 +69,14 @@
     };
 
     Snow.prototype.seed = function () {
-        var count = Math.round(Math.min(110, Math.max(28, (this.w * this.h) / 14000)));
+        var count = Math.round(Math.min(55, Math.max(18, (this.w * this.h) / 26000)));
         this.flakes = [];
         for (var i = 0; i < count; i++) {
             var depth = Math.random();               // 0 = far, 1 = near
             this.flakes.push({
                 x: Math.random() * this.w,
                 y: Math.random() * this.h,
-                r: 0.7 + depth * 2.6,
+                r: 0.6 + depth * 1.9,
                 speed: 14 + depth * 46,
                 sway: 8 + Math.random() * 22,
                 phase: Math.random() * Math.PI * 2,
@@ -130,19 +130,13 @@
         // Homepage hero
         var homeHero = document.querySelector('.hero-section');
         if (homeHero) {
-            homeHero.appendChild(el('hol-bokeh'));
             new Snow(homeHero);
             homeHero.appendChild(el('hol-drift'));
         }
 
-        // Homepage holiday band
-        var band = document.querySelector('.hol-band');
-        if (band) new Snow(band);
-
         // Specials page hero
         var catHero = document.querySelector('.category-hero');
         if (catHero) {
-            catHero.appendChild(el('hol-bokeh'));
             catHero.appendChild(el('hol-lights'));
             new Snow(catHero);
             catHero.appendChild(el('hol-drift'));

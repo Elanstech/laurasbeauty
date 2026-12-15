@@ -30,34 +30,12 @@ body.holiday-theme {
     z-index: 4;
 }
 
-/* warm, out-of-focus lights */
-.hol-bokeh {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    z-index: 3;
-    background:
-        radial-gradient(circle at 8% 22%, rgba(243, 223, 166, 0.30) 0, rgba(243, 223, 166, 0) 9%),
-        radial-gradient(circle at 17% 68%, rgba(217, 181, 107, 0.22) 0, rgba(217, 181, 107, 0) 7%),
-        radial-gradient(circle at 29% 12%, rgba(243, 223, 166, 0.18) 0, rgba(243, 223, 166, 0) 5%),
-        radial-gradient(circle at 71% 16%, rgba(243, 223, 166, 0.22) 0, rgba(243, 223, 166, 0) 6%),
-        radial-gradient(circle at 86% 60%, rgba(217, 181, 107, 0.26) 0, rgba(217, 181, 107, 0) 9%),
-        radial-gradient(circle at 93% 28%, rgba(243, 223, 166, 0.20) 0, rgba(243, 223, 166, 0) 6%),
-        radial-gradient(circle at 60% 86%, rgba(142, 27, 46, 0.35) 0, rgba(142, 27, 46, 0) 16%),
-        radial-gradient(circle at 12% 92%, rgba(142, 27, 46, 0.30) 0, rgba(142, 27, 46, 0) 18%);
-    animation: holBokeh 7s ease-in-out infinite alternate;
-}
-
-@keyframes holBokeh {
-    from { opacity: 0.65; }
-    to   { opacity: 1; }
-}
-
 /* string of warm lights (two layers twinkle out of phase) */
 .hol-lights {
     position: relative;
-    height: 40px;
+    height: 30px;
     pointer-events: none;
+    opacity: 0.9;
 }
 
 .hol-lights::before,
@@ -67,7 +45,7 @@ body.holiday-theme {
     inset: 0;
     background-repeat: repeat-x;
     background-position: center top;
-    background-size: 240px 40px;
+    background-size: 180px 30px;
 }
 
 .hol-lights::before {
@@ -111,7 +89,7 @@ body.holiday-theme {
     left: 0;
     right: 0;
     bottom: -1px;
-    height: 90px;
+    height: 56px;
     pointer-events: none;
     z-index: 6;
     background:
@@ -124,7 +102,6 @@ body.holiday-theme {
 
 body.holiday-theme .hero-section {
     background: var(--hol-evergreen);
-    padding-bottom: 150px;
 }
 
 body.holiday-theme .hero-master-overlay {
@@ -138,20 +115,20 @@ body.holiday-theme .hero-section .scroll-indicator {
 }
 
 body.holiday-theme .fall-offer {
-    max-width: 1080px;
+    max-width: 880px;
 }
 
 body.holiday-theme .fall-offer-kicker {
-    gap: 12px;
-    padding: 9px 22px;
-    margin-bottom: 22px;
+    gap: 10px;
+    padding: 7px 18px;
+    margin-bottom: 18px;
     border: 1px solid rgba(217, 181, 107, 0.55);
     border-radius: 999px;
     background: rgba(18, 37, 26, 0.55);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     color: var(--hol-gold-light);
-    font-size: 0.86rem;
+    font-size: 0.74rem;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     white-space: nowrap;
@@ -168,20 +145,20 @@ body.holiday-theme .fall-offer-kicker i {
 }
 
 body.holiday-theme .fall-offer-title {
-    margin-bottom: 14px;
-    font-size: clamp(2.9rem, 8vw, 6rem);
+    margin-bottom: 26px;
+    font-size: clamp(2.3rem, 5vw, 3.9rem);
     font-weight: 500;
-    line-height: 1;
+    line-height: 1.05;
     text-shadow: 0 6px 40px rgba(0, 0, 0, 0.45);
 }
 
 .hol-title-sub {
     display: block;
-    margin-top: 16px;
+    margin-top: 12px;
     font-family: 'Lato', sans-serif;
-    font-size: clamp(0.85rem, 1.5vw, 1.05rem);
+    font-size: clamp(0.7rem, 1.1vw, 0.82rem);
     font-weight: 700;
-    letter-spacing: 0.32em;
+    letter-spacing: 0.3em;
     text-transform: uppercase;
     color: rgba(251, 246, 236, 0.85);
     text-shadow: none;
@@ -202,20 +179,15 @@ body.holiday-theme .fall-offer-title {
     background: linear-gradient(270deg, transparent, var(--hol-gold));
 }
 
-body.holiday-theme .fall-offer-lede {
-    margin-bottom: 18px;
-    color: rgba(251, 246, 236, 0.9);
-}
-
 /* the offer board becomes four gift cards under a string of lights */
 body.holiday-theme .fall-offer .hol-lights {
-    margin: 0 0 6px;
+    margin: 0 0 10px;
 }
 
 body.holiday-theme .fall-offer-list {
-    gap: 18px;
-    margin-bottom: 36px;
-    padding-top: 22px;
+    gap: 14px;
+    margin-bottom: 20px;
+    padding-top: 0;
     border: 0;
     border-radius: 0;
     background: none;
@@ -235,57 +207,35 @@ body.holiday-theme .fall-offer-list li {
     position: relative;
 }
 
-/* bow */
-body.holiday-theme .fall-offer-list li::before {
-    content: '';
-    position: absolute;
-    top: -21px;
-    left: 50%;
-    width: 68px;
-    height: 44px;
-    margin-left: -34px;
-    z-index: 2;
-    pointer-events: none;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 44'%3E%3Cpath d='M30 23 L20 42 L26 38 L31 43 L35 25 Z' fill='%235E0F1D'/%3E%3Cpath d='M38 23 L48 42 L42 38 L37 43 L33 25 Z' fill='%23741626'/%3E%3Cpath d='M34 21 C25 3 5 2 4 15 C3 28 22 29 34 21 Z' fill='%238E1B2E'/%3E%3Cpath d='M34 21 C43 3 63 2 64 15 C65 28 46 29 34 21 Z' fill='%23A32237'/%3E%3Cpath d='M30 20 C22 10 11 9 10 15 C9 21 20 22 30 20 Z' fill='%235E0F1D' opacity='.55'/%3E%3Cpath d='M38 20 C46 10 57 9 58 15 C59 21 48 22 38 20 Z' fill='%235E0F1D' opacity='.45'/%3E%3Crect x='28.5' y='15' width='11' height='12' rx='4' fill='%23B32A40'/%3E%3Crect x='28.5' y='15' width='11' height='12' rx='4' fill='none' stroke='%23D9B56B' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
-    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.28));
-    transition: transform 0.35s ease;
-}
-
-body.holiday-theme .fall-offer-list li:hover::before {
-    transform: translateY(-3px) scale(1.06);
-}
-
 body.holiday-theme .fall-offer-item {
     position: relative;
-    gap: 10px;
-    padding: 40px 20px 22px;
-    border-radius: 16px;
+    gap: 6px;
+    padding: 24px 14px 16px;
+    border-radius: 14px;
     background:
-        linear-gradient(180deg, var(--hol-cranberry) 0, var(--hol-cranberry) 8px, var(--hol-gold) 8px, var(--hol-gold) 9.5px, transparent 9.5px),
+        linear-gradient(180deg, var(--hol-cranberry) 0, var(--hol-cranberry) 5px, var(--hol-gold) 5px, var(--hol-gold) 6px, transparent 6px),
         linear-gradient(160deg, #FFFFFF 0%, var(--hol-cream) 60%, #F3EAD6 100%);
     color: var(--hol-evergreen);
     text-align: center;
     align-items: center;
     overflow: hidden;
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38), 0 0 0 1px rgba(217, 181, 107, 0.45);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(217, 181, 107, 0.4);
     transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 body.holiday-theme .fall-offer-item:hover,
 body.holiday-theme .fall-offer-item:focus-visible {
     background:
-        linear-gradient(180deg, var(--hol-cranberry) 0, var(--hol-cranberry) 8px, var(--hol-gold) 8px, var(--hol-gold) 9.5px, transparent 9.5px),
+        linear-gradient(180deg, var(--hol-cranberry) 0, var(--hol-cranberry) 5px, var(--hol-gold) 5px, var(--hol-gold) 6px, transparent 6px),
         linear-gradient(160deg, #FFFFFF 0%, var(--hol-cream) 60%, #F3EAD6 100%);
-    transform: translateY(-6px);
-    box-shadow: 0 26px 54px rgba(0, 0, 0, 0.45), 0 0 0 1.5px var(--hol-gold);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36), 0 0 0 1.5px var(--hol-gold);
 }
 
 body.holiday-theme .fall-offer-name {
-    min-height: 2.6em;
-    display: flex;
-    align-items: center;
     font-family: 'Playfair Display', serif;
-    font-size: 1.06rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
     font-weight: 600;
     line-height: 1.3;
     color: var(--hol-evergreen);
@@ -297,23 +247,32 @@ body.holiday-theme .fall-offer-price {
 }
 
 body.holiday-theme .fall-offer-price strong {
-    font-size: 2.7rem;
+    font-size: 1.9rem;
     color: var(--hol-cranberry);
 }
 
 body.holiday-theme .fall-offer-price s {
-    font-size: 1rem;
+    font-size: 0.88rem;
     color: #8C8573;
 }
 
-body.holiday-theme .fall-offer-note {
-    padding: 5px 14px;
-    border-radius: 999px;
-    background: var(--hol-evergreen-2);
+.hol-extras {
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.7);
+    margin: 0 0 26px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
     color: var(--hol-gold-light);
-    font-size: 0.74rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+}
+
+body.holiday-theme .fall-btn {
+    min-height: 48px;
+    padding: 0 28px;
+    font-size: 0.95rem;
+}
+
+body.holiday-theme .fall-offer-actions {
+    margin-bottom: 0;
 }
 
 body.holiday-theme .fall-btn-primary {
@@ -336,10 +295,6 @@ body.holiday-theme .fall-btn-secondary:hover {
     background: rgba(217, 181, 107, 0.14);
 }
 
-body.holiday-theme .fall-offer-terms {
-    color: rgba(251, 246, 236, 0.72);
-}
-
 /* floating Specials button */
 body.holiday-theme .specials-icon-bg {
     background: linear-gradient(135deg, #A32237 0%, var(--hol-cranberry-deep) 100%);
@@ -354,203 +309,6 @@ body.holiday-theme .specials-notification-badge {
     background: linear-gradient(135deg, var(--hol-gold-light) 0%, var(--hol-gold-deep) 100%);
     color: var(--hol-evergreen);
     box-shadow: 0 4px 12px rgba(176, 138, 60, 0.5), 0 0 0 3px rgba(250, 250, 247, 0.98);
-}
-
-/* ==========================================================
-   HOMEPAGE "MORE TO UNWRAP" BAND
-   ========================================================== */
-
-.hol-band {
-    position: relative;
-    padding: 84px 24px 96px;
-    background:
-        radial-gradient(ellipse at 15% 0%, rgba(142, 27, 46, 0.55) 0%, rgba(142, 27, 46, 0) 55%),
-        radial-gradient(ellipse at 90% 100%, rgba(36, 69, 47, 0.9) 0%, rgba(36, 69, 47, 0) 60%),
-        linear-gradient(135deg, #12251A 0%, #1C3626 100%);
-    color: #FBF6EC;
-    overflow: hidden;
-    text-align: center;
-}
-
-.hol-band > .hol-lights {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-}
-
-.hol-band-inner {
-    position: relative;
-    z-index: 5;
-    max-width: 1080px;
-    margin: 0 auto;
-}
-
-.hol-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 14px;
-    font-family: 'Lato', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: #D9B56B;
-}
-
-.hol-band-title {
-    margin: 0 0 14px;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2rem, 4.6vw, 3.3rem);
-    font-weight: 500;
-    line-height: 1.12;
-    color: #FFFFFF;
-}
-
-.hol-band-lede {
-    max-width: 36em;
-    margin: 0 auto 44px;
-    text-wrap: balance;
-    font-size: 1.05rem;
-    line-height: 1.65;
-    color: rgba(251, 246, 236, 0.82);
-}
-
-.hol-band-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 26px;
-    margin-bottom: 42px;
-    text-align: left;
-}
-
-.hol-gift {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding: 34px 34px 30px 40px;
-    border: 1px solid rgba(217, 181, 107, 0.45);
-    border-radius: 22px;
-    background: linear-gradient(150deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.03) 100%);
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-    color: inherit;
-    text-decoration: none;
-    overflow: hidden;
-    transition: transform 0.35s ease, border-color 0.35s ease, background 0.35s ease;
-}
-
-/* ribbon down the left edge */
-.hol-gift::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: 10px;
-    background: linear-gradient(90deg, #5E0F1D 0%, #A32237 45%, #8E1B2E 100%);
-    box-shadow: 1.5px 0 0 #D9B56B;
-}
-
-.hol-gift:hover,
-.hol-gift:focus-visible {
-    transform: translateY(-5px);
-    border-color: #D9B56B;
-    background: linear-gradient(150deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.05) 100%);
-    outline: none;
-}
-
-.hol-gift-tag {
-    align-self: flex-start;
-    padding: 5px 13px;
-    border-radius: 999px;
-    background: rgba(217, 181, 107, 0.16);
-    border: 1px solid rgba(217, 181, 107, 0.5);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: #F3DFA6;
-}
-
-.hol-gift-figure {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2.6rem, 5vw, 3.6rem);
-    font-weight: 600;
-    line-height: 1;
-}
-
-.hol-gift-figure small {
-    margin-left: 8px;
-    font-family: 'Lato', sans-serif;
-    font-size: 0.95rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    -webkit-text-fill-color: rgba(251, 246, 236, 0.85);
-    color: rgba(251, 246, 236, 0.85);
-    font-style: normal;
-}
-
-.hol-gift-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.35rem;
-    font-weight: 600;
-    color: #FFFFFF;
-}
-
-.hol-gift-text {
-    margin: 0;
-    font-size: 0.98rem;
-    line-height: 1.6;
-    color: rgba(251, 246, 236, 0.8);
-}
-
-.hol-gift-link {
-    margin-top: 6px;
-    font-size: 0.9rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    color: #F3DFA6;
-}
-
-.hol-gift-link i {
-    margin-left: 8px;
-    transition: transform 0.3s ease;
-}
-
-.hol-gift:hover .hol-gift-link i {
-    transform: translateX(5px);
-}
-
-.hol-band-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 54px;
-    padding: 0 34px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #F3DFA6 0%, #D9B56B 55%, #B08A3C 100%);
-    color: #12251A;
-    font-family: 'Lato', sans-serif;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 12px 34px rgba(176, 138, 60, 0.35);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.hol-band-cta:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 16px 40px rgba(176, 138, 60, 0.5);
-}
-
-.hol-band-note {
-    display: block;
-    margin-top: 16px;
-    font-size: 0.82rem;
-    color: rgba(251, 246, 236, 0.6);
 }
 
 /* ==========================================================
@@ -592,7 +350,7 @@ body.holiday-theme .category-hero .hero-badge i {
 }
 
 body.holiday-theme .category-hero .hero-title {
-    font-size: clamp(3rem, 8vw, 6rem);
+    font-size: clamp(2.4rem, 5vw, 4rem);
     font-weight: 500;
     line-height: 1.05;
     font-style: italic;
@@ -763,14 +521,6 @@ body.holiday-theme .cta-icon {
    ========================================================== */
 
 @media (max-width: 900px) {
-    body.holiday-theme .fall-offer-list {
-        gap: 34px 14px;
-    }
-
-    .hol-band-grid {
-        grid-template-columns: 1fr;
-    }
-
     body.holiday-theme .service-image-wrapper::after {
         top: auto;
         left: 0;
@@ -782,59 +532,46 @@ body.holiday-theme .cta-icon {
 }
 
 @media (max-width: 480px) {
-    body.holiday-theme .hero-section {
-        padding-bottom: 130px;
-    }
-
     body.holiday-theme .fall-offer-kicker {
         font-size: 0.6rem;
         letter-spacing: 0.07em;
-        padding: 8px 12px;
+        padding: 7px 12px;
         gap: 7px;
     }
 
     .hol-title-sub::before,
     .hol-title-sub::after {
-        width: 20px;
+        width: 18px;
         margin: 0 10px;
     }
 
-    .hol-title-sub {
-        letter-spacing: 0.22em;
+    body.holiday-theme .fall-offer-list {
+        gap: 10px;
     }
 
     body.holiday-theme .fall-offer-item {
-        padding: 34px 12px 18px;
+        padding: 20px 10px 14px;
     }
 
     body.holiday-theme .fall-offer-name {
-        font-size: 0.92rem;
+        font-size: 0.8rem;
     }
 
     body.holiday-theme .fall-offer-price strong {
-        font-size: 2.1rem;
+        font-size: 1.6rem;
     }
 
-    body.holiday-theme .fall-offer-note {
-        font-size: 0.64rem;
-        padding: 4px 10px;
-    }
-
-    .hol-band {
-        padding: 72px 18px 80px;
-    }
-
-    .hol-gift {
-        padding: 28px 24px 26px 32px;
+    .hol-extras {
+        font-size: 0.82rem;
+        margin-bottom: 20px;
     }
 
     .hol-drift {
-        height: 56px;
+        height: 36px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .hol-bokeh,
     .hol-lights::before,
     .hol-lights::after,
     .hol-foil,
@@ -847,9 +584,7 @@ body.holiday-theme .cta-icon {
         animation: none;
     }
 
-    body.holiday-theme .fall-offer-item,
-    body.holiday-theme .fall-offer-list li::before,
-    .hol-gift {
+    body.holiday-theme .fall-offer-item {
         transition: none;
     }
 }
