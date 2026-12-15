@@ -83,6 +83,13 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="servicescat.css">
+
+    <!-- Holiday specials strip (Christmas & New Year 2026): shows through Monday, January 4 2027, New York time, then hides itself -->
+    <link rel="stylesheet" href="../css/holiday-strip.css">
+    <script>
+      /* Tuesday, January 5 2027, 12:00 am in New York is 05:00 UTC */
+      if (Date.now() < Date.UTC(2027, 0, 5, 5, 0, 0)) document.documentElement.classList.add('hol-strip-on');
+    </script>
 </head>
 <body data-category="packages">
 
@@ -470,6 +477,22 @@
     </div>
     
     <div class="hero-content-wrapper">
+        <!-- HOLIDAY SPECIALS STRIP (Christmas & New Year 2026). Hidden after Monday, January 4 2027 by the script in the head. Styles: ../css/holiday-strip.css -->
+        <a href="specials.html" class="hol-strip" aria-label="Holiday specials through January 4: Aroma Express Package $99, regularly $140. Couples Glow, for two, $179, regularly $260. See all specials.">
+            <span class="hol-strip-kicker"><i class="fas fa-snowflake" aria-hidden="true"></i>Holiday Specials &middot; through January 4</span>
+            <span class="hol-strip-offers">
+                <span class="hol-strip-offer">
+                    <span class="hol-strip-name">Aroma Express Package</span>
+                    <span class="hol-strip-price"><strong>$99</strong> <s>$140</s></span>
+                </span>
+                <span class="hol-strip-offer">
+                    <span class="hol-strip-name">Couples Glow, for two</span>
+                    <span class="hol-strip-price"><strong>$179</strong> <s>$260</s></span>
+                </span>
+            </span>
+            <span class="hol-strip-cta">See All Specials <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+
         <div class="hero-badge">
             <i class="fas fa-gift"></i>
             <span id="categoryBadge">Complete Packages</span>
