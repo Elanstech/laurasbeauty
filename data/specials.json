@@ -17,7 +17,7 @@
       "regularPrice": "$130",
       "price": "$99",
       "priceLabel": "Save $31",
-      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24204011&share=true&pId=2609547",
+      "bookNowUrl": "https://l.fresha.com/3w6jn8gqx",
       "image": "../images/holiday/facial-room.jpg",
       "badge": "Holiday Special",
       "benefits": [
@@ -68,13 +68,13 @@
     {
       "id": "holiday-aroma-express",
       "name": "Aroma Express Package",
-      "description": "Take a break from the holiday rush. An express aroma facial, an express massage, an eye treatment and hand paraffin, all in one hour.",
+      "description": "Take a break from the holiday rush. An express aroma facial, an express massage, an eye treatment and hand paraffin, all in one visit.",
       "fullDescription": "A quick reset to relax and recharge before the new year, $99 for the holidays (regularly $140).\n\nEnjoy a 30-minute Express Aroma Facial to refresh and hydrate your skin, followed by a 30-minute Express Massage to melt away tension. Your treatment finishes with a soothing Hand Paraffin and a rejuvenating Eye Treatment.",
-      "duration": "60 min",
+      "duration": "75 min",
       "regularPrice": "$140",
       "price": "$99",
       "priceLabel": "Save $41",
-      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24204440&share=true&pId=2609547",
+      "bookNowUrl": "https://l.fresha.com/3z60n5gdx",
       "image": "../images/holiday/aroma-room.jpg",
       "badge": "Holiday Special",
       "benefits": [
@@ -91,7 +91,7 @@
       "fullDescription": "Laser hair removal is 20% off for the holidays.\n\nLaser works best as a series of sessions spaced weeks apart, so winter is the right time to start. Begin now and you have time to space your sessions out before summer.",
       "duration": "Laser hair removal",
       "price": "20% OFF",
-      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/all-offer?share=true&pId=2609547",
+      "bookNowUrl": "https://l.fresha.com/366nnng9x",
       "image": "../images/holiday/laser.jpg",
       "badge": "20% Off",
       "benefits": [
