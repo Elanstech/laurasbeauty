@@ -4,20 +4,9 @@
    ============================================ */
 
 // ============================================
-// INITIALIZE AOS ANIMATIONS
+// PAGE INITIALIZATION
 // ============================================
 document.addEventListener('DOMContentLoaded', function() {
-    // Initialize AOS
-    if (typeof AOS !== 'undefined') {
-        AOS.init({
-            duration: 1000,
-            easing: 'ease-out-cubic',
-            once: true,
-            offset: 100,
-            delay: 0
-        });
-    }
-
     // Initialize Gallery
     const gallery = new PhotoGallery();
     
@@ -259,44 +248,6 @@ if ('IntersectionObserver' in window) {
 }
 
 // ============================================
-// REVEAL ANIMATIONS ON SCROLL
-// ============================================
-class ScrollReveal {
-    constructor() {
-        this.elements = document.querySelectorAll('.credential-card, .commitment-card, .value-item');
-        this.init();
-    }
-
-    init() {
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                    }
-                });
-            }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            });
-
-            this.elements.forEach(element => {
-                element.style.opacity = '0';
-                element.style.transform = 'translateY(30px)';
-                element.style.transition = 'all 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
-                observer.observe(element);
-            });
-        }
-    }
-}
-
-// Initialize scroll reveal
-document.addEventListener('DOMContentLoaded', () => {
-    new ScrollReveal();
-});
-
-// ============================================
 // FLOATING DECORATIVE ELEMENTS ANIMATION
 // ============================================
 function animateFloatingDecor() {
@@ -383,16 +334,6 @@ function debounce(func, wait) {
         timeout = setTimeout(later, wait);
     };
 }
-
-// Handle window resize
-const handleResize = debounce(() => {
-    // Refresh AOS if needed
-    if (typeof AOS !== 'undefined') {
-        AOS.refresh();
-    }
-}, 250);
-
-window.addEventListener('resize', handleResize);
 
 // ============================================
 // PAGE LOAD OPTIMIZATION

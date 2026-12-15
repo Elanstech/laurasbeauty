@@ -7701,3 +7701,18 @@ a.contact-value:hover {
 /* Pictures carry their real width and height in the HTML so the page does not jump while they load.
    This keeps those numbers from ever stretching a picture: any rule that sets a height still wins. */
 :where(img[width][height]) { height: auto; }
+
+/* ============================================
+   SCROLL REVEAL (see initScrollReveal in script.js)
+   ============================================ */
+.reveal-wait {
+    opacity: 0 !important;
+}
+
+.reveal-in {
+    animation: siteReveal 0.8s cubic-bezier(0.215, 0.61, 0.355, 1) var(--reveal-delay, 0ms) backwards;
+}
+
+@keyframes siteReveal {
+    from { opacity: 0; transform: translateY(28px); }
+}

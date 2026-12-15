@@ -1485,6 +1485,39 @@ class SimpleComponents {
 }
 
 // ============================================
+// SCROLL REVEAL  (elements with data-aos inside a section)
+// The browser itself reports when each element is on screen, so nothing
+// depends on positions measured before the styles load (that left sections
+// blank in Safari). Content is only hidden once this script is running.
+// ============================================
+function initScrollReveal() {
+    const items = document.querySelectorAll('section [data-aos]');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!items.length || reduceMotion || !('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const passed = entry.boundingClientRect.bottom < 0;
+            const el = entry.target;
+            observer.unobserve(el);
+            el.classList.remove('reveal-wait');
+            if (passed) return;
+            el.style.setProperty('--reveal-delay', `${Math.min(Number(el.dataset.aosDelay) || 0, 400)}ms`);
+            el.classList.add('reveal-in');
+            el.addEventListener('animationend', (e) => {
+                if (e.target === el) el.classList.remove('reveal-in');
+            });
+        });
+    }, { rootMargin: '100000px 0px -60px 0px' }); // tall top margin: anything already scrolled past counts too
+
+    items.forEach(el => {
+        el.classList.add('reveal-wait');
+        observer.observe(el);
+    });
+}
+
+// ============================================
 // MAIN INITIALIZATION
 // ============================================
 function initWebsite() {
@@ -1510,15 +1543,8 @@ function initWebsite() {
     SimpleComponents.initFooter();
     SimpleComponents.initAboutCarousels();
     
-    // Initialize AOS if available
-    if (typeof AOS !== 'undefined') {
-        AOS.init({
-            duration: 1000,
-            easing: 'ease-out-cubic',
-            once: true,
-            offset: 100
-        });
-    }
+    // Fade sections in as they scroll into view
+    initScrollReveal();
     
 }
 
