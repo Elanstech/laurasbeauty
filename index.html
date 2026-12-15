@@ -146,6 +146,7 @@
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/holiday.css">
 
     <!-- Google Fonts -->
 
@@ -159,7 +160,7 @@
     <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
 </head>
-<body>
+<body class="holiday-theme">
     
   <!-- ELEGANT PRELOADER -->
     <div class="preloader" id="preloader">
@@ -520,12 +521,14 @@
     <div class="hero-content-wrapper">
         <div class="fall-offer">
             <p class="fall-offer-kicker">
-                <span class="fall-offer-dot" aria-hidden="true"></span>
-                Christmas &amp; New Year Specials &middot; through Monday, January 4
+                <i class="fas fa-snowflake" aria-hidden="true"></i>
+                Christmas &amp; New Year &middot; through January 4
+                <i class="fas fa-snowflake" aria-hidden="true"></i>
             </p>
-            <h1 class="fall-offer-title">Holiday specials at Laura's Beauty&nbsp;Touch</h1>
+            <h1 class="fall-offer-title"><span class="hol-foil">Holiday</span> Specials <span class="hol-title-sub">at Laura's Beauty Touch</span></h1>
             <p class="fall-offer-lede">Holiday pricing on facials, lashes and spa packages &mdash; plus 20% off laser hair removal and a $25 bonus with a $200 gift card.</p>
 
+            <div class="hol-lights" aria-hidden="true"></div>
             <ul class="fall-offer-list">
                 <li>
                     <a href="servicecategories/specials.html" class="fall-offer-item">
@@ -538,7 +541,7 @@
                     <a href="servicecategories/specials.html" class="fall-offer-item">
                         <span class="fall-offer-name">Couples Glow Special</span>
                         <span class="fall-offer-price"><strong>$179</strong> <s>$260</s></span>
-                        <span class="fall-offer-note">Two facials, side by side</span>
+                        <span class="fall-offer-note">For two</span>
                     </a>
                 </li>
                 <li>
@@ -576,6 +579,35 @@
  
 </section>
  
+<!-- HOLIDAY BAND: laser + gift card offers (remove when the holiday specials end) -->
+<section class="hol-band" aria-labelledby="holBandTitle">
+    <div class="hol-lights" aria-hidden="true"></div>
+    <div class="hol-band-inner">
+        <p class="hol-eyebrow"><i class="fas fa-snowflake" aria-hidden="true"></i> Christmas &amp; New Year <i class="fas fa-snowflake" aria-hidden="true"></i></p>
+        <h2 class="hol-band-title" id="holBandTitle">More to <span class="hol-foil">unwrap</span></h2>
+        <p class="hol-band-lede">Two more holiday offers from Laura's Beauty Touch, now through Monday, January 4.</p>
+
+        <div class="hol-band-grid">
+            <a href="servicecategories/specials.html" class="hol-gift">
+                <span class="hol-gift-tag">Laser Hair Removal</span>
+                <span class="hol-gift-figure"><span class="hol-foil">20%</span><small>off</small></span>
+                <span class="hol-gift-name">Holiday Laser Special</span>
+                <p class="hol-gift-text">Treat yourself now and get summer-ready. Start your laser hair removal sessions this winter so you have time to space them out before summer.</p>
+                <span class="hol-gift-link">See the laser special <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+            <a href="https://www.fresha.com/a/lauras-beauty-touch-rego-park-beauty-spa-97-12-66th-avenue-tf24l3iv/gift-cards" target="_blank" rel="noopener" class="hol-gift">
+                <span class="hol-gift-tag">Gift Cards</span>
+                <span class="hol-gift-figure"><span class="hol-foil">$25</span><small>bonus</small></span>
+                <span class="hol-gift-name">Gift Card Bonus</span>
+                <p class="hol-gift-text">Buy a $200 gift card and receive a $25 promotional voucher for yourself, redeemable on services in January or February.</p>
+                <span class="hol-gift-link">Buy a gift card <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+        </div>
+
+        <a href="servicecategories/specials.html" class="hol-band-cta">See All Holiday Specials <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+</section>
+
     <!-- ABOUT LAURA & THE SPA SECTION -->
 <section id="about" class="about-laura-section">
     <div class="about-container">
@@ -1361,7 +1393,7 @@
     <div class="specials-inner">
         <div class="specials-icon-wrap">
             <div class="specials-icon-bg"></div>
-            <i class="fas fa-star specials-icon"></i>
+            <i class="fas fa-snowflake specials-icon"></i>
         </div>
         <span class="specials-label">Specials</span>
         <i class="fas fa-chevron-right specials-arrow"></i>
@@ -1417,6 +1449,7 @@
     
     <!-- Custom JavaScript -->
     <script defer src="script.js"></script>
+    <script defer src="js/holiday.js"></script>
 
     <script src="https://elfsightcdn.com/platform.js" async></script>
 </body>
