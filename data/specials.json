@@ -4,7 +4,8 @@
     "id": "holiday-2026",
     "name": "Christmas & New Year Specials",
     "startDate": "2026-12-14",
-    "terms": "Holiday pricing for a limited time. Gift card voucher is redeemable on services in January or February. Appointments subject to availability."
+    "endDate": "2027-01-04",
+    "terms": "Holiday specials are valid through Monday, January 4, 2027. Gift card voucher is redeemable on services in January or February. Appointments subject to availability."
   },
   "services": [
     {

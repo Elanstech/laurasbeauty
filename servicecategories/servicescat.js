@@ -30,7 +30,7 @@ const categoryConfig = {
     specials: {
         jsonFile: '../data/specials.json',
         title: 'Holiday Specials',
-        subtitle: "Christmas & New Year offers from Laura's Beauty Touch",
+        subtitle: 'Christmas & New Year offers, now through Monday, January 4',
         description: 'Holiday pricing on facials, lashes and spa packages, plus 20% off laser hair removal and a $25 bonus with a $200 gift card.',
         badge: 'Christmas & New Year'
     },
