@@ -1,4 +1,121 @@
 {
   "category": "specials",
-  "services": []
+  "promotion": {
+    "id": "holiday-2026",
+    "name": "Christmas & New Year Specials",
+    "startDate": "2026-12-14",
+    "terms": "Holiday pricing for a limited time. Gift card voucher is redeemable on services in January or February. Appointments subject to availability."
+  },
+  "services": [
+    {
+      "id": "holiday-microdermabrasion-facial",
+      "name": "Microdermabrasion Facial with Deep Pore Cleansing",
+      "description": "Holiday glow, ready to go. A microdermabrasion facial with deep pore cleansing that smooths, brightens and refreshes your skin before the parties and the new year.",
+      "fullDescription": "Our microdermabrasion facial with deep pore cleansing is $99 for the holidays (regularly $130).\n\nA specialized exfoliating treatment that leaves the skin looking polished and smooth, paired with a deep pore cleanse.\n\nGood for:\n• Dull skin\n• Rough texture\n• Enlarged or clogged pores\n• Uneven tone",
+      "duration": "70 min",
+      "regularPrice": "$130",
+      "price": "$99",
+      "priceLabel": "Save $31",
+      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24204011&share=true&pId=2609547",
+      "image": "../images/holiday/facial-room.jpg",
+      "badge": "Holiday Special",
+      "benefits": [
+        "Microdermabrasion exfoliation",
+        "Deep pore cleansing",
+        "Smoother, brighter skin",
+        "$99 instead of $130"
+      ]
+    },
+    {
+      "id": "holiday-couples-glow",
+      "name": "Couples Glow Special",
+      "description": "Glow together this holiday season. Two microdermabrasion facials with deep pore cleansing, side by side, for $179. A gift for your partner, your best friend or your mom.",
+      "fullDescription": "Bring someone you love. The Couples Glow Special is two microdermabrasion facials with deep pore cleansing for $179 (regularly $260 for two).\n\nYou are treated side by side in our couples room, and you both leave with smooth, bright, holiday-ready skin.\n\nTo book for two, call us at (718) 841-9919 or send us a message.",
+      "duration": "70 min each",
+      "regularPrice": "$260",
+      "price": "$179",
+      "priceLabel": "For two",
+      "bookLabel": "Book for Two",
+      "image": "../images/holiday/couples-room.jpg",
+      "badge": "For Two",
+      "benefits": [
+        "Two microdermabrasion facials",
+        "Deep pore cleansing for both guests",
+        "Side by side in our couples room",
+        "$179 for two instead of $260"
+      ]
+    },
+    {
+      "id": "holiday-lash-lift",
+      "name": "Lash Lift",
+      "description": "Wake up with lifted, curled lashes, no mascara needed. Party-ready all season, with results that last for weeks.",
+      "fullDescription": "A lash lift curls and lifts your natural lashes for a low-maintenance, wide-eyed look that lasts for weeks. $89 for the holidays (regularly $99).",
+      "duration": "60 min",
+      "regularPrice": "$99",
+      "price": "$89",
+      "priceLabel": "Save $10",
+      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24192754&share=true&pId=2609547",
+      "image": "../images/holiday/lash-brow-bar.jpg",
+      "badge": "Holiday Special",
+      "benefits": [
+        "Lifted, curled natural lashes",
+        "Low maintenance",
+        "No daily mascara needed",
+        "$89 instead of $99"
+      ]
+    },
+    {
+      "id": "holiday-aroma-express",
+      "name": "Aroma Express Package",
+      "description": "Take a break from the holiday rush. An express aroma facial, an express massage, an eye treatment and hand paraffin, all in one hour.",
+      "fullDescription": "A quick reset to relax and recharge before the new year, $99 for the holidays (regularly $140).\n\nEnjoy a 30-minute Express Aroma Facial to refresh and hydrate your skin, followed by a 30-minute Express Massage to melt away tension. Your treatment finishes with a soothing Hand Paraffin and a rejuvenating Eye Treatment.",
+      "duration": "60 min",
+      "regularPrice": "$140",
+      "price": "$99",
+      "priceLabel": "Save $41",
+      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24204440&share=true&pId=2609547",
+      "image": "../images/holiday/aroma-room.jpg",
+      "badge": "Holiday Special",
+      "benefits": [
+        "30-minute aroma express massage with hot stones",
+        "30-minute aroma express facial",
+        "Eye treatment included",
+        "Hand paraffin treatment"
+      ]
+    },
+    {
+      "id": "holiday-laser-20-off",
+      "name": "Holiday Laser Special",
+      "description": "Treat yourself now and get summer-ready. Start your laser hair removal sessions this winter so you have time to space them out before summer.",
+      "fullDescription": "Laser hair removal is 20% off for the holidays.\n\nLaser works best as a series of sessions spaced weeks apart, so winter is the right time to start. Begin now and you have time to space your sessions out before summer.",
+      "duration": "Laser hair removal",
+      "price": "20% OFF",
+      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/all-offer?share=true&pId=2609547",
+      "image": "../images/holiday/laser.jpg",
+      "badge": "20% Off",
+      "benefits": [
+        "20% off laser hair removal",
+        "Start in winter, be ready by summer",
+        "Time to space out your sessions"
+      ]
+    },
+    {
+      "id": "holiday-gift-card-bonus",
+      "name": "Gift Card Bonus",
+      "description": "Buy a $200 gift card and receive a $25 promotional voucher for yourself, redeemable on services in January or February.",
+      "fullDescription": "Give the gift of self-care and keep a little for yourself.\n\nBuy a $200 gift card and receive a $25 promotional voucher for yourself. The voucher is redeemable on services in January or February.",
+      "duration": "Voucher valid Jan & Feb",
+      "price": "$25 Bonus",
+      "priceLabel": "With a $200 gift card",
+      "bookLabel": "Buy a Gift Card",
+      "bookNowUrl": "https://www.fresha.com/a/lauras-beauty-touch-rego-park-beauty-spa-97-12-66th-avenue-tf24l3iv/gift-cards",
+      "image": "../images/holiday/gift-card-laura.jpg",
+      "badge": "Gift Idea",
+      "benefits": [
+        "Buy a $200 gift card",
+        "Receive a $25 voucher for yourself",
+        "Voucher redeemable on services in January or February"
+      ]
+    }
+  ]
 }

@@ -29,10 +29,10 @@ const categoryConfig = {
     },
     specials: {
         jsonFile: '../data/specials.json',
-        title: 'Spa Specials',
-        subtitle: "Seasonal offers from Laura's Beauty Touch",
-        description: 'There are no specials running right now. New seasonal offers are posted here when they launch.',
-        badge: 'Seasonal Offers'
+        title: 'Holiday Specials',
+        subtitle: "Christmas & New Year offers from Laura's Beauty Touch",
+        description: 'Holiday pricing on facials, lashes and spa packages, plus 20% off laser hair removal and a $25 bonus with a $200 gift card.',
+        badge: 'Christmas & New Year'
     },
     nails: {
         jsonFile: '../data/nails.json',
@@ -297,7 +297,7 @@ function createServiceItem(service, index) {
         bookButton.rel = 'noopener noreferrer';
     }
     bookButton.innerHTML = `
-        <span>Book Now</span>
+        <span>${service.bookLabel || 'Book Now'}</span>
         <i class="fas fa-calendar-check"></i>
     `;
     footer.appendChild(bookButton);
