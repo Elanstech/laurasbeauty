@@ -48,21 +48,21 @@
     },
     {
       "id": "holiday-lash-lift",
-      "name": "Lash Lift",
-      "description": "Wake up with lifted, curled lashes, no mascara needed. Party-ready all season, with results that last for weeks.",
-      "fullDescription": "A lash lift curls and lifts your natural lashes for a low-maintenance, wide-eyed look that lasts for weeks. $89 for the holidays (regularly $99).",
-      "duration": "60 min",
-      "regularPrice": "$99",
+      "name": "Keratin Lash Lift",
+      "description": "Wake up with lifted, curled lashes, no mascara needed. A gentle keratin lash lift with a tint included, party-ready all season.",
+      "fullDescription": "A gentle keratin-based treatment that lifts your natural lashes upward and includes a tint for added definition, with no extensions needed. $89 for the holidays (regularly $120).",
+      "duration": "50 min",
+      "regularPrice": "$120",
       "price": "$89",
-      "priceLabel": "Save $10",
-      "bookNowUrl": "https://www.fresha.com/book-now/lauras-beauty-touch-hyhbouyc/services?lid=2696397&oiid=sv%3A24192754&share=true&pId=2609547",
+      "priceLabel": "Save $31",
+      "bookNowUrl": "https://l.fresha.com/3x6zn7ggx",
       "image": "../images/holiday/lash-brow-bar.jpg",
       "badge": "Holiday Special",
       "benefits": [
-        "Lifted, curled natural lashes",
-        "Low maintenance",
-        "No daily mascara needed",
-        "$89 instead of $99"
+        "Keratin lash lift",
+        "Tint included",
+        "No extensions or daily mascara needed",
+        "$89 instead of $120"
       ]
     },
     {
